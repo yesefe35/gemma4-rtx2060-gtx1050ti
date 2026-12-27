@@ -1,0 +1,12 @@
+#!/bin/bash
+# Wrapper placed where Ollama looks for llama-server. Only Gemma 4 26B gets the extra flags.
+# Set these two for your machine:
+G=/usr/local/lib/ollama/llama-server            # the original binary
+M="$HOME/models/mtp-gemma-4-26B-A4B-it-Q8_0.gguf"  # MTP draft model
+case " $* " in
+ *sha256-4c856523d61d*) # digest prefix of gemma4:26b-a4b-it-qat, check yours with: ollama show --modelfile
+  if [ -r "$M" ]; then exec "$G" "$@" --no-mmproj-offload -fit off -ngl 99 -ts 1,0 \
+   -ot 'blk\.(2[2-9])\.ffn_.*_exps.*=CUDA1,blk\.([6-9]|1[0-9]|2[01])\.ffn_.*_exps.*=CPU' \
+   --spec-type draft-mtp -md "$M" -devd CUDA0 --spec-draft-n-max 4 --spec-draft-p-min 0.9 --cache-ram 1024; fi;;
+esac
+exec "$G" "$@"

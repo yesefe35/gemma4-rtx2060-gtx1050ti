@@ -1,0 +1,53 @@
+setup,question,score_0_to_1,first_token_seconds,prompt_tokens
+old: short excerpts,ad,1.0,20.8,7087
+old: short excerpts,zipla,0.0,20.9,7088
+old: short excerpts,kurt,0.0,1.9,7080
+old: short excerpts,canta,0.0,0.6,7094
+old: short excerpts,kayit,0.0,0.5,7085
+old: short excerpts,muzik,0.0,0.4,7083
+old: short excerpts,neden,0.0,2.1,7096
+old: short excerpts,renk,0.0,20.9,7083
+old: short excerpts,yarim,1.0,0.5,7088
+old: short excerpts,demo,1.0,0.5,7086
+old: short excerpts,dil,1.0,1.9,7093
+old: short excerpts,yok,1.0,21.0,7088
+old: short excerpts,genel,0.29,1.9,7092
+archive search only,ad,1.0,21.6,7249
+archive search only,zipla,1.0,1.9,7543
+archive search only,kurt,1.0,1.8,7218
+archive search only,canta,0.0,2.8,7789
+archive search only,kayit,1.0,2.5,7293
+archive search only,muzik,1.0,1.0,7189
+archive search only,neden,1.0,2.6,7623
+archive search only,renk,1.0,1.8,7230
+archive search only,yarim,1.0,1.4,7349
+archive search only,demo,1.0,1.0,7200
+archive search only,dil,1.0,3.6,8058
+archive search only,yok,1.0,1.7,7202
+archive search only,genel,0.29,3.2,7927
+summary + archive search,ad,1.0,39.3,13298
+summary + archive search,zipla,1.0,1.7,13481
+summary + archive search,kurt,1.0,1.3,13277
+summary + archive search,canta,1.0,40.4,13616
+summary + archive search,kayit,1.0,1.8,13390
+summary + archive search,muzik,1.0,1.0,13286
+summary + archive search,neden,1.0,1.8,13523
+summary + archive search,renk,1.0,1.4,13327
+summary + archive search,yarim,1.0,1.3,13408
+summary + archive search,demo,1.0,0.6,13244
+summary + archive search,dil,1.0,40.5,13598
+summary + archive search,yok,1.0,39.2,13246
+summary + archive search,genel,0.71,40.4,13618
+"summary + archive search, second topic",ad,1.0,23.5,7765
+"summary + archive search, second topic",sunucu,1.0,25.3,8437
+"summary + archive search, second topic",kargo,1.0,23.5,7792
+"summary + archive search, second topic",vt,1.0,3.3,8106
+"summary + archive search, second topic",yedek,1.0,3.3,8106
+"summary + archive search, second topic",neden,1.0,1.8,7972
+"summary + archive search, second topic",logo,1.0,23.8,8030
+"summary + archive search, second topic",yarim,1.0,23.5,7777
+"summary + archive search, second topic",bicim,1.0,3.3,8070
+"summary + archive search, second topic",acilis,1.0,3.8,8592
+"summary + archive search, second topic",yazi,1.0,23.2,7717
+"summary + archive search, second topic",yok,1.0,23.3,7742
+"summary + archive search, second topic",genel,0.86,4.8,8460
