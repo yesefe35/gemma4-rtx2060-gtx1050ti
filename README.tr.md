@@ -25,6 +25,18 @@
 - **Hesap:** Sonucu ayrıca küçük bir programla doğrulamak.
 - **Hafıza:** Eski mesajları modele özetletmek, soruyla ilgili parçaları arşivden aynen getirmek.
 
+## Kullanabileceğin araçlar
+
+Hepsi yalnız Python'un kendi kütüphanesini kullanır, `code/` klasöründedir:
+
+- `bench_speed.py`: Ayarları aynı üç istemle karşılaştırır.
+- `gemma_raw_prompt.py`: Yarım kalan cevabı sürdürür, fazla uzayan düşünmeyi düzgün kapatır.
+- `chat_memory.py`: Uzun sohbet için özet istemi ve arşiv araması.
+- `static_checks.py`: Tekrarlanan kodu, eksik ve tanımsız adları yakalar.
+- `token_estimate.py`: Gemma'nın token sayısını tahmin eder.
+
+Karşılaştığımız tuzaklar: [docs/lessons.md](docs/lessons.md) (İngilizce).
+
 ## Bilinen sınırlar
 
 - Kod denetimi yavaşlatıyor: ortanca süre 30 saniyeden 114 saniyeye, en uzun soru 776 saniyeye çıktı.

@@ -102,6 +102,22 @@ Token estimates based on bytes were wrong by up to 3x on digit-heavy text such a
 - Finding one row in a 1500-row table: still wrong at times.
 - Some rule-heavy tasks (chess check detection, list diff) keep failing.
 
+## Tools you can reuse
+
+Standard library only, no install. Each file explains its use at the top.
+
+| File | What it does |
+|---|---|
+| [code/bench_speed.py](code/bench_speed.py) | Same three prompts, so you can compare settings |
+| [code/gemma_raw_prompt.py](code/gemma_raw_prompt.py) | Resume a cut-off answer, or close an overlong thinking block |
+| [code/chat_memory.py](code/chat_memory.py) | Summary prompt and archive search for long chats |
+| [code/static_checks.py](code/static_checks.py) | Catch repeated code, missing names and undefined names |
+| [code/token_estimate.py](code/token_estimate.py) | Estimate Gemma tokens without the tokenizer |
+
+`chat_memory.py` and `bench_speed.py` are simplified English versions of what we measured. The scores above come from our own Turkish setup, so results with these files may differ.
+
+Pitfalls we ran into: [docs/lessons.md](docs/lessons.md).
+
 ## 6. Next idea, not tested
 
 Place experts by how often they are used instead of by layer. By our estimate one expert is about 3.35 MB, so uploading a missing expert over x8 costs roughly 5x more than computing it on this CPU. That favours keeping hot experts on the GPU and computing the rest on the CPU, for example with llama.cpp's `--moe-cache-mib` and `--moe-cache-cpu-share`. We have found no published numbers for Gemma 4 on two unequal cards.
